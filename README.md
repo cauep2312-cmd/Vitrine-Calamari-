@@ -1,6 +1,6 @@
 # Vitrine da Live · Calamari
 
-**Agora:** `index.html` abre direto o WhatsApp de uma das vendedoras (Adriana ou Gislaine, sorteada). A vitrine com as peças ficou guardada em `vitrine.html`.
+`whatsapp.html` é uma página alternativa que abre direto o WhatsApp de uma das vendedoras, sem peças.
 
 Vitrine das peças da live do Instagram da Calamari (desde 1994).
 
